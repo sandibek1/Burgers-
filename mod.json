@@ -1,0 +1,18 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "sandibek1.burgers",
+	"name": "Burgers!",
+	"version": "v1.0.0",
+	"developer": "Blu3Balled",
+	"description": "Get burgers for completing levels!",
+	"repository": "https://github.com/yourname/Burgers",
+	"dependencies": {
+		"geode.node-ids": "v1.24.0"
+	}
+}
